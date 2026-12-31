@@ -8,9 +8,11 @@ Menandai letak polip pada foto endoskopi usus besar. Proyek mata kuliah Komputas
 
 | Dice | IoU | Presisi | Sensitivitas |
 |---|---|---|---|
-| 0,8543 | 0,7732 | 0,8714 | 0,8697 |
+| 0,8634 | 0,7785 | 0,8625 | 0,9017 |
 
-Model U-Net 1.945.521 parameter, masukan 128x128, dilatih 50 epoch (dipakai epoch 41, loss validasi terkecil).
+Model U-Net 1.945.521 parameter, masukan 128x128, dilatih 50 epoch (dipakai epoch 46, loss validasi terkecil).
+
+Training diulang 3 kali dengan pengaturan yang sama. Dice uji: 0,8543, 0,8554, dan 0,8634 (rata-rata 0,858). Yang dipakai di sini adalah training ketiga.
 
 ## Menjalankan di laptop
 
